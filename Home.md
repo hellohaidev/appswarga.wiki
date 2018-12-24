@@ -3,5 +3,4 @@ Aplikasi management warga dimana pada kontent home berisikan laporan data statis
 * Data Warga
 * Data KK
 
-![dashboard home](https://pasteboard.co/HTbbraYH.png)
-
+![A test image](https://pasteboard.co/HTbbraYH.png)
